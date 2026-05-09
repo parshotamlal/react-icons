@@ -23,6 +23,7 @@ export function SearchInput() {
   };
   return (
     <input
+      autoFocus
       type="text"
       aria-label="search"
       className="px2 py1"
